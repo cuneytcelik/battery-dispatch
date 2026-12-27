@@ -1,0 +1,4 @@
+pyomo>=6.8,<7
+highspy>=1.8,<2
+matplotlib>=3.9
+pytest
